@@ -1,6 +1,5 @@
 package ian.projects.catalogservice.domain;
 
-import java.math.BigDecimal;
 import java.util.Objects;
 
 //This class represents an Entity.
@@ -49,8 +48,7 @@ public class BookEntity {
 		}
 
 	}
-		
-				
+
 	@Override
 	public int hashCode() {
 		return Objects.hash(isbn);
@@ -67,7 +65,5 @@ public class BookEntity {
 		BookEntity other = (BookEntity) obj;
 		return Objects.equals(isbn, other.isbn);
 	}
-	
-	
 
 }
