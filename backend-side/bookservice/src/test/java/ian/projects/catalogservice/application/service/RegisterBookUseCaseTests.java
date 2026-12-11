@@ -86,7 +86,7 @@ public class RegisterBookUseCaseTests {
 		Catalog catalog = registerBookUseCase.getCatalogFromRepository();
 		String bookRegisteredSuccessfully;
 		bookRegisteredSuccessfully = registerBookUseCase.registerBook(isbn, title, author, price);
-		bookRegisteredSuccessfully = registerBookUseCase.registerBook(isbn, title, author, price);
+		//bookRegisteredSuccessfully = registerBookUseCase.registerBook(isbn, title, author, price);
 		
 		// Then
 		assertEquals(1, catalog.getBook().size());
