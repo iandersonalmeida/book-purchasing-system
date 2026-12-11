@@ -1,4 +1,4 @@
-package ian.projects.backend.domain;
+package ian.projects.catalogservice.domain;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

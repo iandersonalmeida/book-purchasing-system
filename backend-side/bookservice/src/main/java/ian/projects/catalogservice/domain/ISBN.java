@@ -207,6 +207,13 @@ public final class ISBN {
 		ISBN other = (ISBN) obj;
 		return Objects.equals(normalizedValue, other.normalizedValue);
 	}
+
+	@Override
+	public String toString() {
+		return "ISBN [value=" + value + "]";
+	}
+	
+	
 	
 	
 }

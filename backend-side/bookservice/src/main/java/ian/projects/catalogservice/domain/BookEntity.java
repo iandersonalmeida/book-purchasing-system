@@ -66,4 +66,13 @@ public class BookEntity {
 		return Objects.equals(isbn, other.isbn);
 	}
 
+	@Override
+	public String toString() {
+		return "BookEntity [isbn=" + isbn + "]";
+	}
+
+	public ISBN getIsbn() {
+		return isbn;
+	}
+
 }

@@ -1,4 +1,4 @@
-package ian.projects.backend.domain;
+package ian.projects.catalogservice.domain;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
@@ -9,9 +9,6 @@ import java.util.Currency;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import ian.projects.catalogservice.domain.BookEntity;
-import ian.projects.catalogservice.domain.ISBN;
-import ian.projects.catalogservice.domain.Price;
 
 public class BookEntityTests {
 
