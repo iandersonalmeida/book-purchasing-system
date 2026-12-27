@@ -63,13 +63,13 @@ The Catalog backend is the first functional microservice implemented. To avoid a
 ##### Microservice Internal Structure
 The codebase for the Catalog microservice is organized into four clear, functional boundaries:
 
-* **`domain` :** This is the heart of the microservice, containing framework-free Java code. It holds the entities, aggregates, and value objects (like `Book`, `ISBN`, and `Price`), domain services for stateless business logic, and the abstract repository interfaces (contracts) required by the domain.
+* **`domain` :** Contains the core business model and rules of the microservice. It includes domain entities, aggregates, value objects, and repository contracts required by the domain. The domain is independent of frameworks and infrastructure technologies.
 
 * **`presentation` :** Responsible for exposing the microservice to the external world. It contains the REST Controllers (e.g., `BookController` using `@RestController`) that receive incoming HTTP traffic, handle request parameters, and map exceptions into clean HTTP responses.
 
-* **`application` :** Acts as a thin coordination layer. It receives requests from the presentation layer, handles Data Transfer Objects (DTOs), uses mappers, and orchestrates the execution of the business logic defined within the domain.
+* **`application` :** Acts as a coordination layer responsible for orchestrating application use cases. It coordinates the execution of domain operations while relying on domain contracts and respecting the business rules enforced by the domain model.
 
-* **`infrastructure` :** Contains all the technical details and framework configurations that allow the microservice to run. This is where Spring Data JPA repositories, database drivers, and cloud configurations reside, fulfilling the data persistence contracts defined by the domain.
+* **`infrastructure` :** Contains the technical implementations and configurations required by the microservice. It is responsible for implementing the necessary technical contracts, such as persistence, while keeping infrastructure concerns separate from the domain model.
 
 By enforcing this structure, the microservice achieves maximum testability—allowing core business rules to be tested with lightning-fast unit tests—and ensures that the service can evolve, scale, or change its database technology without affecting its core business definition.
 
