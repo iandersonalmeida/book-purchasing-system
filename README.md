@@ -65,7 +65,7 @@ The codebase for the Catalog microservice is organized into four clear, function
 
 * **`domain` :** Contains the core business model and rules of the microservice. It includes domain entities, aggregates, value objects, and repository contracts required by the domain. The domain is independent of frameworks and infrastructure technologies.
 
-* **`presentation` :** Responsible for exposing the microservice to the external world. It contains the REST Controllers (e.g., `BookController` using `@RestController`) that receive incoming HTTP traffic, handle request parameters, and map exceptions into clean HTTP responses.
+* **`presentation` :** Intended to provide the external entry points to the microservice. This layer is not yet implemented and may contain REST controllers or other interfaces when required.
 
 * **`application` :** Acts as a coordination layer responsible for orchestrating application use cases. It coordinates the execution of domain operations while relying on domain contracts and respecting the business rules enforced by the domain model.
 
